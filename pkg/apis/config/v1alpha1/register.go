@@ -49,6 +49,7 @@ const (
 	ResourceNameStrategyGroupConfigurations = "strategygroupconfigurations"
 	ResourceNameStrategyGroups              = "strategygroups"
 	ResourceNameIRQTuningConfigurations     = "irqtuningconfigurations"
+	ResourceNamePowerAwareConfigurations    = "powerawareconfigurations"
 )
 
 // Resource takes an unqualified resource and returns a Group qualified GroupResource
@@ -92,6 +93,8 @@ func addKnownTypes(scheme *runtime.Scheme) error {
 		&StrategyGroupList{},
 		&IRQTuningConfiguration{},
 		&IRQTuningConfigurationList{},
+		&PowerAwareConfiguration{},
+		&PowerAwareConfigurationList{},
 
 		// global resource portrait configuration
 		&GlobalResourcePortraitConfiguration{},
