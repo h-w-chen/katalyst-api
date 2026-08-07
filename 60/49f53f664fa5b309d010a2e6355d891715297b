@@ -1,0 +1,16 @@
+pkg/apis/config/v1alpha1/register.go
+  h_ed2b82735deea5 53,99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "6049f53f664fa5b309d010a2e6355d891715297b",
+  "prompts": {},
+  "humans": {
+    "h_ed2b82735deea5": {
+      "author": "Hongwei Chen <hongwei.chen@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
